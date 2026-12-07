@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install dependencies: Chromium, FFmpeg, Node.js, supervisor, Python/websockets
 RUN apk add --no-cache \
